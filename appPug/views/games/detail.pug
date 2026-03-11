@@ -1,0 +1,12 @@
+extends ../layout
+
+block content
+  h1 #{title}
+  if game
+    img(src=game.image, alt=game.name, onerror="this.onerror=null;this.src='/images/placeholder.png'")
+    p Name: #{game.name}
+    p Console: #{game.console}
+    p Year: #{game.year}
+    p: a(href="/games/" + game.id + "/related") See related games
+  else
+    p Game not found.

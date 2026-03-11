@@ -1,0 +1,12 @@
+extends ../layout
+
+block content
+  h1 #{title}
+  if product
+    img(src=product.image, alt=product.name, onerror="this.onerror=null;this.src='/images/placeholder.png'")
+    p Name: #{product.name}
+    p Category: #{product.category}
+    p Year: #{product.year}
+    p: a(href="/products/" + product.id + "/related") See related products
+  else
+    p Product not found.

@@ -1,0 +1,17 @@
+doctype html
+html
+  head
+    meta(name='viewport', content='width=device-width, initial-scale=1')
+    title= title
+    link(rel='stylesheet', href='/stylesheets/style.css')
+  body
+    nav
+      a(href='/') Home
+      |  
+      a(href='/products') Products
+      |  
+      a(href='/games') Games
+    .container
+      block content
+    footer
+      p © 2026 My Store

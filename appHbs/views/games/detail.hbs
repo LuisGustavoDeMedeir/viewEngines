@@ -1,0 +1,10 @@
+<h1>{{title}}</h1>
+{{#if game}}
+  <img src="{{game.image}}" alt="{{game.name}}" onerror="this.onerror=null;this.src='/images/placeholder.png'" />
+  <p>Name: {{game.name}}</p>
+  <p>Console: {{game.console}}</p>
+  <p>Year: {{game.year}}</p>
+  <p><a href="/games/{{game.id}}/related">See related games</a></p>
+{{else}}
+  <p>Game not found.</p>
+{{/if}}

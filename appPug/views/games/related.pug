@@ -1,0 +1,9 @@
+extends ../layout
+
+block content
+  h1 #{title}
+  p Related games for item #{id}.
+  ul
+    li Related game 1
+    li Related game 2
+  a(href="/games/" + id) Back to game

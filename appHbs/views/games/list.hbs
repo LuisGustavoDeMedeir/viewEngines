@@ -1,0 +1,15 @@
+<h1>{{title}}</h1>
+<ul class="item-grid">
+  {{#if games.length}}
+    {{#each games}}
+      <li>
+        <a href="/games/{{this.id}}">
+          <img src="{{this.image}}" alt="{{this.name}}" onerror="this.onerror=null;this.src='/images/placeholder.png'" />
+          <span>{{this.name}}</span>
+        </a>
+      </li>
+    {{/each}}
+  {{else}}
+    <p>No games available yet.</p>
+  {{/if}}
+</ul>

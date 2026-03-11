@@ -1,0 +1,19 @@
+<%- include('../partials/header') %>
+<div class="container">
+  <h1><%= title %></h1>
+  <ul class="item-grid">
+    <% if (products.length === 0) { %>
+      <p>No products available yet.</p>
+    <% } else { %>
+      <% products.forEach(function(p) { %>
+        <li>
+          <a href="/products/<%= p.id %>">
+            <img src="<%= p.image %>" alt="<%= p.name %>" onerror="this.onerror=null;this.src='/images/placeholder.png'" />
+            <span><%= p.name %></span>
+          </a>
+        </li>
+      <% }) %>
+    <% } %>
+  </ul>
+</div>
+<%- include('../partials/footer') %>

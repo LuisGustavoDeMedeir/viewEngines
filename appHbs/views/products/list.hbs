@@ -1,0 +1,15 @@
+<h1>{{title}}</h1>
+<ul class="item-grid">
+  {{#if products.length}}
+    {{#each products}}
+      <li>
+        <a href="/products/{{this.id}}">
+          <img src="{{this.image}}" alt="{{this.name}}" onerror="this.onerror=null;this.src='/images/placeholder.png'" />
+          <span>{{this.name}}</span>
+        </a>
+      </li>
+    {{/each}}
+  {{else}}
+    <p>No products available yet.</p>
+  {{/if}}
+</ul>

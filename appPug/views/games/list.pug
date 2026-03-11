@@ -1,0 +1,13 @@
+extends ../layout
+
+block content
+  h1 #{title}
+  if games.length
+    ul.item-grid
+      each g in games
+        li
+          a(href="/games/" + g.id)
+            img(src=g.image, alt=g.name, onerror="this.onerror=null;this.src='/images/placeholder.png'")
+            span #{g.name}
+  else
+    p No games available yet.

@@ -1,0 +1,14 @@
+<%- include('../partials/header') %>
+<div class="container">
+  <h1><%= title %></h1>
+  <% if (product) { %>
+    <img src="<%= product.image %>" alt="<%= product.name %>" onerror="this.onerror=null;this.src='/images/placeholder.png'" />
+    <p>Name: <%= product.name %></p>
+    <p>Category: <%= product.category %></p>
+    <p>Year: <%= product.year %></p>
+    <p><a href="/products/<%= product.id %>/related">See related products</a></p>
+  <% } else { %>
+    <p>Product not found.</p>
+  <% } %>
+</div>
+<%- include('../partials/footer') %>

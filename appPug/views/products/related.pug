@@ -1,0 +1,9 @@
+extends ../layout
+
+block content
+  h1 #{title}
+  p Related products for item #{id}.
+  ul
+    li Related item 1
+    li Related item 2
+  a(href="/products/" + id) Back to product
